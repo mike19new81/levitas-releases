@@ -1,6 +1,6 @@
-# Neutrino Next – Versionen für die Dreambox DM920
+# Levitas – Versionen für die Dreambox DM920
 
-Hier liegen nur die fertigen Versionen von **Neutrino Next**, einer eigenen Oberfläche für die Dreambox DM920.
+Hier liegen nur die fertigen Versionen von **Levitas**, einer eigenen Oberfläche für die Dreambox DM920.
 Der Quellcode ist nicht öffentlich.
 
 Die Box holt neue Versionen selbst: **Menü › Einstellungen › System › Software › Online nach Updates suchen**
@@ -15,10 +15,10 @@ Die Box holt neue Versionen selbst: **Menü › Einstellungen › System › Sof
 | `latest.json.sig` | Ed25519-Signatur über `latest.json` (Base64) |
 | `LICENSES.txt` | Lizenzen der eingebauten Bibliotheken |
 
-Die Box spielt nur ein, was mit dem Schlüssel von Neutrino Next signiert ist und dessen Prüfsumme stimmt.
+Die Box spielt nur ein, was mit dem Schlüssel von Levitas signiert ist und dessen Prüfsumme stimmt.
 Die bisherige Version bleibt erhalten; startet eine neue Version nicht, holt die Box die vorige von selbst zurück.
 
 ## Lizenzen
 
-Neutrino Next nutzt freie Rust-Bibliotheken (MIT, Apache-2.0, BSD-3-Clause, Zlib, ISC u. a.).
+Levitas nutzt freie Rust-Bibliotheken (MIT, Apache-2.0, BSD-3-Clause, Zlib, ISC u. a.).
 Die Liste mit allen Lizenztexten steht in [LICENSES.txt](LICENSES.txt) und liegt jedem Release bei.
